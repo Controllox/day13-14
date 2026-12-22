@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Курсы — Языковой портал</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap head">
+      <a href="index.html" class="logo">
+        <span class="badge">ЯП</span>
+        <span>Языковой портал</span>
+      </a>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="courses.html" class="active">Курсы</a>
+      </nav>
+      <a href="booking.html" class="btn">Записаться на бесплатный урок</a>
+    </div>
+  </header>
+  <main>
+    <div class="block">
+      <div class="wrap">
+        <div class="label">Направления обучения</div>
+        <h2>Актуальные курсы</h2>
+        <div class="two">
+          <div class="card course">
+            <img src="img/en.png" alt="Английский язык">
+            <div>
+              <h3>Английский язык</h3>
+              <div class="price">от 950 руб. / занятие</div>
+              <p>Разговорная практика, грамматика и подготовка к международным экзаменам для работы и жизни за рубежом.</p>
+              <a href="booking.html" class="btn dark">Выбрать курс</a>
+            </div>
+          </div>
+          <div class="card course">
+            <img src="img/kitaski.png" alt="Китайский язык">
+            <div>
+              <h3>Китайский язык</h3>
+              <div class="price">от 1 100 руб. / занятие</div>
+              <p>Постановка тонов, иероглифика и деловая лексика с преподавателями-востоковедами и носителями.</p>
+              <a href="booking.html" class="btn dark">Выбрать курс</a>
+            </div>
+          </div>
+          <div class="card course">
+            <img src="img/italian.png" alt="Итальянский язык">
+            <div>
+              <h3>Итальянский язык</h3>
+              <div class="price">от 950 руб. / занятие</div>
+              <p>Живая разговорная речь, культура Италии и уверенное общение в путешествиях с первых недель.</p>
+              <a href="booking.html" class="btn dark">Выбрать курс</a>
+            </div>
+          </div>
+          <div class="card course">
+            <img src="img/ispania.png" alt="Испанский язык">
+            <div>
+              <h3>Испанский язык</h3>
+              <div class="price">от 950 руб. / занятие</div>
+              <p>Интенсивная практика аудирования и общения для свободных поездок по Испании и Латинской Америке.</p>
+              <a href="booking.html" class="btn dark">Выбрать курс</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="block muted">
+      <div class="wrap">
+        <div class="label">Онлайн-расчёт</div>
+        <h2>Калькулятор примерной стоимости курса</h2>
+        <div class="calc">
+          <div class="card">
+            <div class="fields">
+              <label>
+                Иностранный язык
+                <select id="lang">
+                  <option value="Английский язык" data-rate="950">Английский язык</option>
+                  <option value="Китайский язык" data-rate="1100">Китайский язык</option>
+                  <option value="Итальянский язык" data-rate="950">Итальянский язык</option>
+                  <option value="Испанский язык" data-rate="950">Испанский язык</option>
+                </select>
+              </label>
+              <label>
+                Продолжительность занятия
+                <select id="duration">
+                  <option data-label="45 минут (стандарт)">45 минут (стандарт)</option>
+                  <option data-label="60 минут">60 минут</option>
+                  <option data-label="90 минут">90 минут</option>
+                </select>
+              </label>
+              <label>
+                Количество занятий в месяц (от 4 до 30)
+                <input id="lessons" type="number" min="4" max="30" value="8">
+              </label>
+              <label>
+                Формат обучения
+                <select id="format">
+                  <option value="1" data-label="Мини-группа (до 6 чел.)">Мини-группа (до 6 чел.)</option>
+                  <option value="1.5" data-label="Индивидуально">Индивидуально</option>
+                </select>
+              </label>
+            </div>
+            <div class="notes">
+              <p><b>Скидка 10%</b> при оплате абонемента от 16 занятий в месяц.</p>
+              <p><b>Бесплатно:</b> вводное тестирование и доступ к интерактивной платформе.</p>
+            </div>
+          </div>
+          <div class="result">
+            <div>
+              <div class="label">Итоговый расчёт</div>
+              <p id="details">
+                Курс: Английский язык<br>
+                Формат: Мини-группа (до 6 чел.)<br>
+                Объём: 8 занятий (45 минут (стандарт))
+              </p>
+            </div>
+            <div>
+              <div class="caption">Примерная стоимость в месяц:</div>
+              <div class="total" id="total">7 600 руб.</div>
+              <a href="booking.html" class="btn white">Записаться на пробный урок</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <h3>Языковой портал</h3>
+        <p>Обучение иностранным языкам онлайн для любых целей.</p>
+      </div>
+      <div>
+        <div class="label">Адрес школы</div>
+        <p>г. Пермь, ул. Ленина, д. 50, офис 302</p>
+      </div>
+      <div>
+        <div class="label">Контакты</div>
+        <p>+7 (342) 255-44-33<br>info@lang-portal.ru</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
